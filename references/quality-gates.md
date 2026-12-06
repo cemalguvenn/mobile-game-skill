@@ -25,6 +25,11 @@ Komutlar projenin `CLAUDE.md`'sindedir; yoksa bul ve ekle.
 - [ ] Başlatma sırası logla doğrulandı: hiçbir reklam/analytics SDK'sı UMP ve ATT'den (ve çocuk
       kitlesi kararından) önce başlamıyor; ATT reddi, UMP hatası ve UMP cevapsızlığı
       senaryoları global LESSONS'daki davranışla uyuşuyor.
+- [ ] Onay akışı değiştiyse cihazda AB testi: QA build'inde UMP `debugGeography: EEA` (test id =
+      cihazın `identifierForVendor`'ı, build'e yazılmaz) ve açılışta onay sıfırlama ile kabul, ret,
+      kısmi seçim ve Ayarlar'dan geri çekme senaryoları; her birinde Firebase'e giden onay, ATT
+      ve SDK başlatma logdan doğrulanır. Ön koşul: AdMob'da mesaj **bu uygulamaya** bağlı ve
+      yayında.
 - [ ] IAP mantığı testleri: aynı işlemin tekrar teslimi (callback tekrarı, yeniden açılış)
       tek ödül veriyor; aynı işlem kimliği her yerde kullanılıyor (global LESSONS, RevenueCat
       notu); süresi dolmuş abonelik restore ile geri gelmiyor.

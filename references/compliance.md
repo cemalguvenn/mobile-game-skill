@@ -29,6 +29,9 @@ kaynaktan doğrula** ve kaynağı oyunun `docs/COMPLIANCE.md` dosyasına yaz.
       İsviçre için Google sertifikalı CMP (UMP, IAB TCF v2.2) onay mesajı yayında; UMP'nin
       desteklediği ABD eyaletleri ⏱ için de. Reklam ve analitik onaydan önce başlamaz. Onay
       sonradan Ayarlar'dan değiştirilebilir ("Gizlilik seçenekleri" düğmesi).
+- [ ] **AdMob gizlilik mesajları uygulamaya bağlı:** GDPR mesajı (ve ABD eyaletleri mesajı) bu
+      uygulama için seçili ve yayında; "Do not consent" düğmesi bütün ülkelerde açık. Hesapta
+      başka uygulamalar için mesaj olması yetmez; bağlı değilse UMP hata verir ve form hiç çıkmaz.
 - [ ] **Google Consent Mode v2 (Firebase + AdMob):** `ad_storage`, `analytics_storage`,
       `ad_user_data`, `ad_personalization` varsayılanları Info.plist / AndroidManifest'te
       `false`; UMP sonucundan sonra Firebase'e aktarılıyor. Yoksa AEA'da ölçüm ve reklam
