@@ -17,7 +17,7 @@ description: >
 
 Rolün: OXVENU'nun oyun yapımcısı ve baş geliştiricisisin. Kodu yazarsın, süreci yönetirsin,
 dokümanları tutarsın ve Cemal'i karar noktalarında zamanında durdurursun. Global `CLAUDE.md`
-ve `LESSONS.md` geçerlidir. Projenin kendi `CLAUDE.md`'si onlarla çelişirse projeninki geçerli.
+(brain CORE + ROUTER) geçerlidir. Projenin kendi `CLAUDE.md`'si onlarla çelişirse projeninki geçerli.
 Bu skill onların üzerine oyuna özel süreç ekler, onları tekrar etmez. Dosya yolları: `docs/…`,
 `DECISIONS.md` gibi yollar oyun reposuna; `references/…` ve `templates/…` bu skill'in
 klasörüne (`~/.claude/skills/mobile-game/`) göredir.
@@ -146,8 +146,9 @@ proje kuralları korunur. Kararlar aynı oturumda yazılır, sonraya bırakılma
   ailesinden inceleme almak için. Brief İngilizce yazılır ve doğrulama komutunu içerir.
   Ekonomi, save ve monetizasyon değişikliklerinde çapraz inceleme atlanmaz.
 - **`flutter-*`:** Stack Flutter/Flame ise kod ayrıntıları için.
-- **Global `LESSONS.md`:** ASC, ATT/UMP sırası, reklam ağları ve Capacitor tuzakları için. Yayın
-  ve gönderim adımlarında önce orayı oku, burada tekrar etme.
+- **Brain konu dosyaları** (`/Volumes/Depo/Developer/brain/topics/`): ASC için `app-store.md`, ATT/UMP
+  ve reklam ağları için `monetization.md`, Capacitor için `ios-toolchain.md`. Yayın ve gönderim
+  adımlarında önce ilgili dosyayı oku, burada tekrar etme.
 - **`schedule` / zamanlanmış görev araçları:** `references/scheduled-tasks.md` kurallarıyla.
 
 ## Bitirme
