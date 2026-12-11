@@ -13,7 +13,7 @@
 
 | Tür | Branch | Ek kontrol |
 |---|---|---|
-| Hata/performans | `fix/…` | Hatayı yeniden üreten test önce yazılır. Performans işi ölçümle başlar ve ölçümle biter (global LESSONS'daki xctrace yöntemi) |
+| Hata/performans | `fix/…` | Hatayı yeniden üreten test önce yazılır. Performans işi ölçümle başlar ve ölçümle biter (brain `topics/ios-toolchain.md`'deki xctrace yöntemi) |
 | Özellik | `feat/…` | Önce GDD'ye kısa bir bölüm; arkasında feature flag olur; analytics event'leri tanımlanır |
 | İçerik/seviye | `content/…` | Çözücü ve zorluk doğrulaması; zorluk eğrisinde ani sıçrama olmaz |
 | Ekonomi/monetizasyon | `feat/econ-…` | `monetization.md` kuralları, oyuncu etkisi kontrolü, çapraz aile incelemesi zorunlu |

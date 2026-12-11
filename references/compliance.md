@@ -69,7 +69,7 @@ kaynaktan doğrula** ve kaynağı oyunun `docs/COMPLIANCE.md` dosyasına yaz.
 - [ ] **App Privacy etiketleri** veri envanteriyle birebir uyuşuyor.
 - [ ] **ATT (yalnızca izleme varsa):** IDFA veya uygulamalar arası izleme yoksa ATT istenmez
       ve `NSUserTrackingUsageDescription` eklenmez (çocuk sınıfı C'de yasak). Varsa metin dürüst
-      ve yerelleştirilmiş, sıra UMP → ATT → SDK init (global LESSONS). UMP panelinde IDFA mesajı
+      ve yerelleştirilmiş, sıra UMP → ATT → SDK init (brain `topics/monetization.md`). UMP panelinde IDFA mesajı
       açıksa kodda ayrıca `requestTrackingAuthorization` çağrılmaz.
 - [ ] **Yaş derecelendirmesi anketi** güncel soru setiyle ⏱ (Apple'ın yeni 13+/16+/18+
       kademeleri ve sonradan eklenen soruların son tarihleri) gerçeğe uygun dolduruldu; reklam
@@ -176,6 +176,6 @@ kaynaktan doğrula** ve kaynağı oyunun `docs/COMPLIANCE.md` dosyasına yaz.
 
 ## Bu dosyayı güncel tutmak
 - Yılda bir (Ocak) ve büyük bir mağaza veya yasa değişikliğinde ⏱ maddeleri web'den doğrula,
-  değişeni burada güncelle ve global `LESSONS.md`'ye tarihli bir madde ekle.
+  değişeni burada güncelle ve brain'deki ilgili `topics/*.md` dosyasına tarihli bir madde ekle.
 - Apple ve Google'ın yaklaşan zorunlulukları aylık "bağımlılık ve SDK sağlığı" görevinde
   (`scheduled-tasks.md`) takip edilir.

@@ -4,7 +4,10 @@
 
 Kurallar:
 - Önce proje klasörünü aç: `/Volumes/Depo/Developer/<oyun-adı>`, `git init`, `CLAUDE.md`'ye
-  `Durum: prototip`. Mevcut bir oyunun reposuna yazılmaz.
+  `Durum: prototip`. Mevcut bir oyunun reposuna yazılmaz. Cemal açıkça başka bir boş klasör
+  verdiyse (ör. bir test klasörü) orada kalınır ve bu `CLAUDE.md`'ye not edilir.
+- Kapı 0 onaylanınca brain'e proje kaydı açılır: `projects/<oyun>.md` ve `projects/INDEX.md`
+  satırı (`topics/brain-maintenance.md` kurallarıyla). Test ve deneme klasörleri için açılmaz.
 - Turlar sırayla gelir. Bir turda en fazla 5 soru sorulur. Seçenekli sorularda
   `AskUserQuestion` kullan ve önerdiğin seçeneği ilk sıraya, "(Önerilen)" etiketiyle koy.
 - Cemal'in cevabı kısa olabilir. Boşlukları sen doldur, varsayımını açıkça yaz ve bir sonraki
@@ -69,7 +72,7 @@ Stack satırı o numaraya bağlanır. Tablodaki bilgileri karar anında güncel 
 
 | Seçenek | Güçlü yanı | Zayıf yanı | Uygun tür |
 |---|---|---|---|
-| Vite + TS + Canvas 2D/Pixi + Capacitor | Ekibin en çok deneyimi var (Neko Belt, Last Broadcast, Axia Sort), Claude ile en hızlı iterasyon, web'den promo ve demo, Capacitor reklam/IAP eklentileri | WKWebView GPU süreci sürekli hareket eden canvas'ta ısınma yapıyor (global LESSONS 2026-12-05). Ses tuzakları (`.m4a` fetch). Ağır parçacık ve fizik zor | Bulmaca, sıralama, merge, idle, UI ağırlıklı ve çoğu zaman durağan ekranlı oyunlar |
+| Vite + TS + Canvas 2D/Pixi + Capacitor | Ekibin en çok deneyimi var (Neko Belt, Last Broadcast, Axia Sort), Claude ile en hızlı iterasyon, web'den promo ve demo, Capacitor reklam/IAP eklentileri | WKWebView GPU süreci sürekli hareket eden canvas'ta ısınma yapıyor (brain `topics/ios-toolchain.md`, Performans). Ses tuzakları (`.m4a` fetch). Ağır parçacık ve fizik zor | Bulmaca, sıralama, merge, idle, UI ağırlıklı ve çoğu zaman durağan ekranlı oyunlar |
 | Flutter + Flame | Impeller ile native çizim, güçlü UI, Flutter deneyimi var, `flutter-*` skill'leri | Oyun araçları ve ekosistemi motorlardan zayıf | UI ağırlıklı 2D oyunlar, kart ve bulmaca |
 | SwiftUI + SpriteKit | En iyi iOS performansı, ısı ve pil, küçük binary | Yalnızca Apple platformları; Android kapısı kapanır | Yalnızca iOS hedefli, akıcılığı kritik 2D oyunlar |
 | Godot 4 | Gerçek motor: fizik, 2D/3D, sahne sistemi. Metin tabanlı sahneler Claude'a uygun | Reklam/IAP eklentileri olgun değil, yeni öğrenme maliyeti | Fizik veya aksiyon ağırlıklı, 3D'ye yakın oyunlar |
@@ -92,7 +95,7 @@ Oynanış kodundan önce kurulur. Her madde iskeletin bir parçasıdır:
       oyun aynı çalışsın.
 - [ ] **Reklam ve IAP soyutlaması:** arayüz arkasında olsun ve test modu bayrağı taşısın. Release
       build'i test bayrağı açıkken başarısız olmalı (global kural).
-- [ ] **Onay akışı:** UMP → ATT → SDK init sırası (global LESSONS). Çocuk kitlesi ayarları
+- [ ] **Onay akışı:** UMP → ATT → SDK init sırası (brain `topics/monetization.md`). Çocuk kitlesi ayarları
       buraya bağlanır (`kids-privacy.md`).
 - [ ] **Hata yakalama:** global hata yakalayıcı ve açılışta billing hatasının yakalanması.
 - [ ] **i18n:** ilk günden; koda gömülü metin olmaz.
@@ -118,7 +121,7 @@ iste: **Go**, **İterasyon** (değişiklik listesiyle) veya **No-go**.
 
   No-go çıkarsa karar kaydedilir; repoyu arşivlemek veya uzak repoda durumunu değiştirmek
   için ayrıca onay alınır. Neden yürümediği `LESSONS.md`'ye, projeler arası bir ders
-  varsa global `LESSONS.md`'ye yazılır.
+  varsa brain'deki ilgili `topics/*.md` dosyasına yazılır.
 - **Kapı 2 — İlk saat:** FTUE, ilk saatin içeriği, ilerleme ve ekonomi hazır; monetizasyon
   test modunda bağlı. Cemal FTUE'yi temiz kurulumla değerlendirir.
 - **Kapı 3 — Yayın adayı:** `quality-gates.md` geçti, mağaza varlıkları ve gizlilik politikası

@@ -68,7 +68,7 @@ Her oturumun başında:
    - Yeni bir oyun fikri → **Yol A: Yeni oyun** (`references/new-game.md`). Yeni oyun her
      zaman `/Volumes/Depo/Developer/<oyun-adı>` altında kendi klasöründe başlar. Başka bir
      oyunun reposuna asla yazılmaz; oturum mevcut bir oyunun klasöründeyse önce yeni klasöre
-     geç.
+     geç. İstisna: Cemal açıkça boş bir klasör verdiyse (ör. test) orada kalınır.
    - `Durum: prototip` olan oyun → Yol A'ya `DECISIONS.md`'deki son kapıdan devam edilir.
      Bekleyen bir kapı varsa önce o sorulur; kapılar sıradan bir PR ile atlanmaz.
    - `Durum: canlı` olan oyun → **Yol B: Mevcut oyun** (`references/existing-game.md`). App

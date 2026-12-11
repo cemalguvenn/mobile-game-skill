@@ -13,7 +13,7 @@ ve onay ister (`existing-game.md`).
   kazanmak istemiyorum" gibi utandırıcı ret metni, kazara satın alma.
 - Ödüllü reklam her zaman isteğe bağlıdır ve verdiği değer gerçektir. İzlenmezse oyuncu
   cezalandırılmaz.
-- Rastgele içerikli paketlerde olasılık tablosu gösterilir (global LESSONS, 3.1.1).
+- Rastgele içerikli paketlerde olasılık tablosu gösterilir (brain `topics/app-store.md`, 3.1.1).
 - Reklam kaldırma satın alımı interstitial ve banner'ı kaldırır, ödüllü reklamı isteğe bağlı
   bırakır. Kapsam mağaza açıklamasında net yazılır.
 - Her SKU'nun reklam hakkı (var mı, süresi, restore ile geri gelir mi) `docs/ECONOMY.md`'deki

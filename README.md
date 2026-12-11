@@ -14,4 +14,4 @@ It covers:
 git clone https://github.com/cemalguvenn/mobile-game-skill ~/.claude/skills/mobile-game
 ```
 
-Built for OXVENU's own workflow; it refers to the author's global `CLAUDE.md`/`LESSONS.md` and local paths, so adapt those parts to your setup. Not legal advice: items marked ⏱ must be verified against current official sources.
+Built for OXVENU's own workflow; it refers to the author's global `CLAUDE.md`, a shared notes repo ("brain") for cross-project lessons, and local paths, so adapt those parts to your setup. Not legal advice: items marked ⏱ must be verified against current official sources.

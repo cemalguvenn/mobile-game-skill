@@ -31,8 +31,10 @@ kural).
 
 - Yalnızca bu oyunu ilgilendiren ders → projenin `LESSONS.md` dosyası.
 - Başka projelerde de işe yarayacak ders (araç tuzağı, Apple süreci, SDK davranışı, makine) →
-  global `~/.claude/LESSONS.md`. Kaynak proje parantez içinde yazılır. Projeye yalnızca tek
-  satırlık bir referans konur.
+  brain'deki ilgili `topics/*.md` dosyası (`/Volumes/Depo/Developer/brain/topics/`), biçim ve
+  yetki `topics/brain-maintenance.md` kurallarıyla (Claude yazar; Codex/agy yalnızca `inbox/`).
+  Önce aynı konudaki madde aranır, varsa güncellenir. Projeye yalnızca tek satırlık bir referans
+  konur. `~/.claude/LESSONS.md` taşındı; oraya yazılmaz.
 - Claude hafızası, oturumlar arası çalışma bağlamı içindir. Repoda yazılı olanı tekrar etmez.
 - Ders, bulunduğu oturumda yazılır. Eskiyen ders güncellenir veya silinir.
 
